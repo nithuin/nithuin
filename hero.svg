@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+<title id="title">Nithin — Gamer. Developer. World Builder.</title>
+<desc id="desc">A midnight blue game editor viewport with a glowing mint portal, wireframe terrain, and Unreal Engine, UNIGINE and Unity labels.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090e1c"/><stop offset="1" stop-color="#14213b"/></linearGradient>
+ <linearGradient id="portal" x2="0" y2="1"><stop stop-color="#78ffcf"/><stop offset="1" stop-color="#40bcd8"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#36e5bb" stop-opacity=".2"/><stop offset="1" stop-color="#36e5bb" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9ebbd4" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1280" height="520" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="1278" height="518" rx="20" fill="url(#grid)" stroke="#2a3d54"/>
+<path d="M0 58H1280M0 456H1280" stroke="#2a3d54"/>
+<g font-family="Consolas, monospace" font-size="13" letter-spacing="2">
+ <circle cx="33" cy="29" r="4" fill="#79ffcd"/><text x="48" y="34" fill="#8fa9bd">NITHUIN / WORLD EDITOR</text>
+ <text x="1064" y="34" fill="#79ffcd">PERSPECTIVE +</text>
+</g>
+<ellipse cx="1015" cy="278" rx="250" ry="220" fill="url(#aura)"/>
+<g fill="none" stroke="#33536b" stroke-width="1">
+ <path d="M745 373L831 344L896 363L957 337L1025 357L1091 335L1174 359L1280 341M705 399L814 363L894 386L960 354L1031 379L1096 354L1188 384L1280 362M660 435L798 387L891 417L965 376L1040 411L1105 377L1207 422L1280 392M740 456L831 344M875 456L896 363M971 456L957 337M1068 456L1025 357M1179 456L1091 335M1279 456L1174 359"/>
+</g>
+<path d="M896 352V177L1020 113L1138 178V352L1020 416Z" fill="#0b1724" fill-opacity=".65" stroke="#456775"/>
+<path d="M925 351V193L1020 143L1110 193V351L1020 399Z" fill="#152f38" stroke="url(#portal)" stroke-width="3"/>
+<path d="M949 340V208L1020 170L1087 208V340L1020 377Z" fill="#0a1725" stroke="#79ffcd" stroke-opacity=".25"/>
+<path d="M1020 170V377M949 208L1087 340M1087 208L949 340" stroke="#79ffcd" stroke-opacity=".12"/>
+<path d="M1004 263H1036M1020 247V279" stroke="#79ffcd" stroke-width="2"/>
+<g font-family="Consolas, monospace" font-size="11" fill="#79ffcd" letter-spacing="2"><text x="1135" y="152">X</text><text x="1170" y="271">Y</text><text x="1016" y="99">Z</text></g>
+<path d="M60 104H94M60 104V138M1218 411H1184M1218 411V377" stroke="#79ffcd" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <text x="72" y="159" fill="#79ffcd" font-family="Consolas, monospace" font-size="14" letter-spacing="4">PLAYER 01 / CREATOR MODE</text>
+ <text x="66" y="257" fill="#f1f6fc" font-weight="800" font-size="100" letter-spacing="-5">NITHIN<tspan fill="#79ffcd">.</tspan></text>
+ <text x="72" y="301" fill="#c3d0df" font-size="25">Gamer. Developer. World Builder.</text>
+ <text x="72" y="338" fill="#8196ae" font-size="17">From the first frame to a world worth exploring.</text>
+ <g font-family="Consolas, monospace" font-size="13" letter-spacing="1">
+  <rect x="72" y="370" width="175" height="36" rx="5" fill="#15352f" stroke="#3e7b69"/><text x="89" y="393" fill="#a4ffdc">UNREAL ENGINE</text>
+  <rect x="259" y="370" width="124" height="36" rx="5" fill="#192d43" stroke="#3d5d79"/><text x="278" y="393" fill="#a8d4ff">UNIGINE</text>
+  <rect x="395" y="370" width="106" height="36" rx="5" fill="#29263d" stroke="#605478"/><text x="417" y="393" fill="#d5c1ff">UNITY</text>
+ </g>
+</g>
+<g font-family="Consolas, monospace" font-size="12" letter-spacing="2"><text x="32" y="493" fill="#8fa9bd">PLAY → BUILD → ITERATE</text><text x="954" y="493" fill="#79ffcd">IMAGINATION HAS NO MAP.</text></g>
+</svg>
